@@ -1,0 +1,837 @@
+{
+  "dav2": {
+    "parameters": 24785089,
+    "technical_checks": [
+      {
+        "model": "dav2",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          640,
+          480
+        ],
+        "source_rgb": [
+          1,
+          3,
+          480,
+          640
+        ],
+        "pixel_values": [
+          1,
+          3,
+          518,
+          686
+        ],
+        "raw_depth": [
+          1,
+          518,
+          686
+        ],
+        "native_depth": [
+          1,
+          1,
+          518,
+          686
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 0.9311618208885193,
+        "depth_max_m": 4.733466148376465,
+        "peak_allocated_bytes": 256884736,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          640,
+          480
+        ],
+        "source_rgb": [
+          1,
+          3,
+          480,
+          640
+        ],
+        "pixel_values": [
+          1,
+          3,
+          518,
+          686
+        ],
+        "raw_depth": [
+          1,
+          518,
+          686
+        ],
+        "native_depth": [
+          1,
+          1,
+          518,
+          686
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.45430326461792,
+        "depth_max_m": 3.0079185962677,
+        "peak_allocated_bytes": 258981888,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          480,
+          360
+        ],
+        "source_rgb": [
+          1,
+          3,
+          360,
+          480
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 0.9432130455970764,
+        "depth_max_m": 6.287712574005127,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          480,
+          360
+        ],
+        "source_rgb": [
+          1,
+          3,
+          360,
+          480
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.6709667444229126,
+        "depth_max_m": 3.348782539367676,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          320,
+          240
+        ],
+        "source_rgb": [
+          1,
+          3,
+          240,
+          320
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 0.873292863368988,
+        "depth_max_m": 6.125219345092773,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          320,
+          240
+        ],
+        "source_rgb": [
+          1,
+          3,
+          240,
+          320
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.6294370889663696,
+        "depth_max_m": 3.335766315460205,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          160,
+          120
+        ],
+        "source_rgb": [
+          1,
+          3,
+          120,
+          160
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.083596110343933,
+        "depth_max_m": 5.446972370147705,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          160,
+          120
+        ],
+        "source_rgb": [
+          1,
+          3,
+          120,
+          160
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.6993862390518188,
+        "depth_max_m": 3.4389290809631348,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          80,
+          60
+        ],
+        "source_rgb": [
+          1,
+          3,
+          60,
+          80
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.3477466106414795,
+        "depth_max_m": 4.780970096588135,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      },
+      {
+        "model": "dav2",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          80,
+          60
+        ],
+        "source_rgb": [
+          1,
+          3,
+          60,
+          80
+        ],
+        "pixel_values": [
+          1,
+          3,
+          392,
+          518
+        ],
+        "raw_depth": [
+          1,
+          392,
+          518
+        ],
+        "native_depth": [
+          1,
+          1,
+          392,
+          518
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 2.0189907550811768,
+        "depth_max_m": 3.281061887741089,
+        "peak_allocated_bytes": 194708480,
+        "peak_reserved_bytes": 385875968
+      }
+    ],
+    "components": {
+      "backbone": 22056576,
+      "neck": 2700768,
+      "head": 27745
+    }
+  },
+  "zoedepth": {
+    "parameters": 343789698,
+    "technical_checks": [
+      {
+        "model": "zoedepth",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          640,
+          480
+        ],
+        "source_rgb": [
+          1,
+          3,
+          480,
+          640
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          512
+        ],
+        "raw_depth": [
+          1,
+          384,
+          512
+        ],
+        "native_depth": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.2090609073638916,
+        "depth_max_m": 6.1368021965026855,
+        "peak_allocated_bytes": 1927345152,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          640,
+          480
+        ],
+        "source_rgb": [
+          1,
+          3,
+          480,
+          640
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          512
+        ],
+        "raw_depth": [
+          1,
+          384,
+          512
+        ],
+        "native_depth": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.2487505674362183,
+        "depth_max_m": 4.719356060028076,
+        "peak_allocated_bytes": 1929180160,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          480,
+          360
+        ],
+        "source_rgb": [
+          1,
+          3,
+          360,
+          480
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          512
+        ],
+        "raw_depth": [
+          1,
+          384,
+          512
+        ],
+        "native_depth": [
+          1,
+          1,
+          360,
+          480
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.2835720777511597,
+        "depth_max_m": 6.246004104614258,
+        "peak_allocated_bytes": 1929180160,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          480,
+          360
+        ],
+        "source_rgb": [
+          1,
+          3,
+          360,
+          480
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          512
+        ],
+        "raw_depth": [
+          1,
+          384,
+          512
+        ],
+        "native_depth": [
+          1,
+          1,
+          360,
+          480
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.2372493743896484,
+        "depth_max_m": 5.327711582183838,
+        "peak_allocated_bytes": 1929180160,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          320,
+          240
+        ],
+        "source_rgb": [
+          1,
+          3,
+          240,
+          320
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          512
+        ],
+        "raw_depth": [
+          1,
+          384,
+          512
+        ],
+        "native_depth": [
+          1,
+          1,
+          240,
+          320
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.3492467403411865,
+        "depth_max_m": 6.392139434814453,
+        "peak_allocated_bytes": 1929180160,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          320,
+          240
+        ],
+        "source_rgb": [
+          1,
+          3,
+          240,
+          320
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          512
+        ],
+        "raw_depth": [
+          1,
+          384,
+          512
+        ],
+        "native_depth": [
+          1,
+          1,
+          240,
+          320
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.2523373365402222,
+        "depth_max_m": 3.110487222671509,
+        "peak_allocated_bytes": 1929180160,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          160,
+          120
+        ],
+        "source_rgb": [
+          1,
+          3,
+          120,
+          160
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          480
+        ],
+        "raw_depth": [
+          1,
+          384,
+          480
+        ],
+        "native_depth": [
+          1,
+          1,
+          120,
+          160
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.371658444404602,
+        "depth_max_m": 6.633162498474121,
+        "peak_allocated_bytes": 1895764992,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          160,
+          120
+        ],
+        "source_rgb": [
+          1,
+          3,
+          120,
+          160
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          480
+        ],
+        "raw_depth": [
+          1,
+          384,
+          480
+        ],
+        "native_depth": [
+          1,
+          1,
+          120,
+          160
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.3527610301971436,
+        "depth_max_m": 4.293313980102539,
+        "peak_allocated_bytes": 1895764992,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0010",
+        "rgb_size_wh": [
+          80,
+          60
+        ],
+        "source_rgb": [
+          1,
+          3,
+          60,
+          80
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          480
+        ],
+        "raw_depth": [
+          1,
+          384,
+          480
+        ],
+        "native_depth": [
+          1,
+          1,
+          60,
+          80
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.5107183456420898,
+        "depth_max_m": 5.359219074249268,
+        "peak_allocated_bytes": 1895764992,
+        "peak_reserved_bytes": 2147483648
+      },
+      {
+        "model": "zoedepth",
+        "image_id": "0011",
+        "rgb_size_wh": [
+          80,
+          60
+        ],
+        "source_rgb": [
+          1,
+          3,
+          60,
+          80
+        ],
+        "pixel_values": [
+          1,
+          3,
+          384,
+          480
+        ],
+        "raw_depth": [
+          1,
+          384,
+          480
+        ],
+        "native_depth": [
+          1,
+          1,
+          60,
+          80
+        ],
+        "output_gt_shape": [
+          1,
+          1,
+          480,
+          640
+        ],
+        "depth_min_m": 1.5988391637802124,
+        "depth_max_m": 2.6680800914764404,
+        "peak_allocated_bytes": 1895764992,
+        "peak_reserved_bytes": 2147483648
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+# Предварительный протокол. Все размеры указаны как width, height.
+project: Monocular-Depth-Estimation
+status: draft
+seed: 42
+dataset:
+  name: NYU Depth V2
+  root: data
+  test_manifest: data/manifests/test.csv
+  official_test_count: 654
+  original_size_wh: [640, 480]
+  depth_unit: meters
+  fixed_test_set_for_all_configurations: true
+model_states:
+  - id: dav2_pretrained
+    model: depth_anything_v2_small_metric_indoor
+    backend: huggingface_transformers
+    model_id: depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf
+    revision: 8078d68a9c75a972131914f6afd0c1723be0da7f
+    checkpoint: checkpoints/dav2
+  - id: dav2_finetuned
+    model: depth_anything_v2_small_metric_indoor
+    backend: huggingface_transformers
+    model_id: depth-anything/Depth-Anything-V2-Metric-Indoor-Small-hf
+    revision: 8078d68a9c75a972131914f6afd0c1723be0da7f
+    checkpoint: checkpoints/dav2_finetuned_best.pth
+  - id: zoedepth_n_pretrained
+    model: zoedepth_n
+    backend: huggingface_transformers
+    model_id: Intel/zoedepth-nyu
+    revision: 52ae69caf7896c927909b3ceab4249c235e16dc1
+    checkpoint: checkpoints/zoedepth
+rgb_resolutions_wh:
+  - [640, 480]
+  - [480, 360]
+  - [320, 240]
+  - [160, 120]
+  - [80, 60]
+expected_configuration_count: 15
+preprocessing:
+  rgb_downsample_interpolation: area
+  preserve_aspect_ratio: true
+  use_native_model_preprocessing: true
+  record_internal_input_size: true
+  keep_ground_truth_at_original_resolution: true
+  prediction_resize_interpolation: bilinear
+  prediction_resize_target: ground_truth_size
+  align_prediction_using_ground_truth: false
+validity:
+  same_ground_truth_mask_for_all_configurations: true
+  require_finite_ground_truth: true
+  require_positive_ground_truth: true
+  mask_source: depths
+  min_depth_m: 0.0
+  min_depth_exclusive: true
+  max_depth_m: 10.0
+  max_depth_inclusive: true
+  crop_protocol: none
+  invalid_prediction_on_valid_ground_truth: error
+  empty_mask_policy: error
+metrics:
+  names: [mae, rmse, absrel, delta1]
+  delta1_threshold: 1.25
+  delta1_comparison: strict_less_than
+  aggregation: mean_per_image
+evaluation:
+  device: auto
+  batch_size: 1
+  use_test_for_hyperparameter_or_checkpoint_selection: false
+outputs:
+  per_image_metrics: results/metrics/per_image.csv
+  aggregate_metrics: results/metrics/summary.csv
+  run_metadata: results/logs/evaluation_run.json
+  prediction_dir: results/predictions
+  figure_dir: figures
+pending_confirmation:
+  - fine_tuned_checkpoint_after_training

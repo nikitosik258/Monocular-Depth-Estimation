@@ -1,0 +1,371 @@
+{
+  "description": "Фактические данные этапов 7–9, инференс и обучение не выполняются",
+  "command": ".\\.venv\\Scripts\\python.exe scripts/generate_figures.py",
+  "output_directory": "figures/",
+  "dpi": 300,
+  "font": "DejaVu Sans",
+  "models": {
+    "dav2_pretrained": [
+      "DAV2 исходная",
+      "#0072B2",
+      "o"
+    ],
+    "dav2_finetuned": [
+      "DAV2 дообученная",
+      "#D55E00",
+      "s"
+    ],
+    "zoedepth_n_pretrained": [
+      "ZoeDepth-N",
+      "#009E73",
+      "^"
+    ]
+  },
+  "sizes_wh": [
+    [
+      640,
+      480
+    ],
+    [
+      480,
+      360
+    ],
+    [
+      320,
+      240
+    ],
+    [
+      160,
+      120
+    ],
+    [
+      80,
+      60
+    ]
+  ],
+  "examples": {
+    "0001": "kitchen_0004",
+    "0009": "office_0005",
+    "0014": "office_0007"
+  },
+  "example_sizes_wh": [
+    [
+      640,
+      480
+    ],
+    [
+      320,
+      240
+    ],
+    [
+      80,
+      60
+    ]
+  ],
+  "selection_rule": "Первые три разные сцены в Test manifest до расчёта метрик",
+  "depth_display_range_m": [
+    0,
+    10
+  ],
+  "absolute_error_display_range_m": [
+    0,
+    7
+  ],
+  "error_scale_basis": "Округлённый вверх максимум по всем 45 архивам без отсечения",
+  "data_sources": [
+    {
+      "file": "results/metrics/summary.csv",
+      "sha256": "9b9e20ce4ca41df230e215a345ca920280f6a201a0dab0ae17bded2b47351585"
+    },
+    {
+      "file": "results/metrics/per_image.csv",
+      "sha256": "bc7972accc3f3bc12d334ffdcb58a629bc8f5303dd43d203d278ac550c4735cf"
+    },
+    {
+      "file": "results/metrics/comparison.csv",
+      "sha256": "d8ca388baa9143d14eb9d5bcaa9c77c7c61b4b45504d5beda77b136575df4680"
+    },
+    {
+      "file": "results/metrics/paired_comparison.csv",
+      "sha256": "c4eb25916c86983b3a99ca55a68bb60b5072066a1a21431dac0e2a3108fbb356"
+    },
+    {
+      "file": "results/logs/evaluation_run.json",
+      "sha256": "26ebc1cdc053ad45dafea7b6a8da5d3c809645626172519626f943410bb06aab"
+    },
+    {
+      "file": "results/logs/training_run.json",
+      "sha256": "eb807550c8cc3142f530a1e207ad6b0aaa17b43d90097194d4f25fd5f494118c"
+    },
+    {
+      "file": "results/predictions/test_examples/selection.json",
+      "sha256": "73072ea22513218ee0b903d088202f44763f84d3e8b0eac7e2ecac818aeeb72d"
+    },
+    {
+      "file": "src/plots.py",
+      "sha256": "1c029f56766d7488d2401788aaea076638aeddb181f7682c5d347e3d9bf5794c"
+    },
+    {
+      "file": "scripts/generate_figures.py",
+      "sha256": "dd98f227fe207ad43cd5a09e7b4545ed082b7291e1159db680941e1f44b5db11"
+    },
+    {
+      "file": "scripts/analyze_results.py",
+      "sha256": "0c808a2b96ac1cf13951164a84d2515b48906ad8512c8c481578a232cc36e56d"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_640x480_0001.npz",
+      "sha256": "3ff011cb9a1c7a86e567a4635e514ed565f7d1277f9b0780d3bca680ec9e7e00"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_640x480_0009.npz",
+      "sha256": "bf0ca8ec36bfe2e9cb6067d71aecee302c220dcfe96b0bf9468f02ea00be7df2"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_640x480_0014.npz",
+      "sha256": "eff68be8eafe59fe019e8e4304377780f8a2d63e4123edcc9c9bc9a93752a8f4"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_480x360_0001.npz",
+      "sha256": "e0cc055c9955c69f8e48f76c052855de350b9fbe72c7e792805043d2651fcb78"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_480x360_0009.npz",
+      "sha256": "dc271bd0f8fa715c85ca12138ee8ba03d51cc1de11001b8fbafc9c39222f6ee3"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_480x360_0014.npz",
+      "sha256": "7e8d776d5b6ad5c41ebb8b6a5eecd533ee7c6b7051892ab2b277b73ccccb55b6"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_320x240_0001.npz",
+      "sha256": "298aa16a053366b4dd8d5977943301893dd0af449c92b908a827bc986bfefa46"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_320x240_0009.npz",
+      "sha256": "f714b5765c82f4e63a643004072048ae6311cedc6affd20abb1e8642b1686801"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_320x240_0014.npz",
+      "sha256": "7204e26a8aa385db2c5864ccb7460f6eb5b355a82e15e8ca318747bb1664a6d7"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_160x120_0001.npz",
+      "sha256": "573e1d9188f71285b72bbf43357d99ed983033baaf05c3c26be4cefe0f7a4e3d"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_160x120_0009.npz",
+      "sha256": "941669ecc4bcc50e42d51f064fa204e16728ef4162d04b70c303a9945ce19905"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_160x120_0014.npz",
+      "sha256": "450b6e990f84cd11d0d9567118ac5334c5c62f84e31c1c9ccdf6121a25ed7d33"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_80x60_0001.npz",
+      "sha256": "a5affe9cb9dca5351578da19b14d138dda9cf2262f10d0b2e8f9cef50b4e099e"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_80x60_0009.npz",
+      "sha256": "5b3774bc06abe0c7780252a9da363b85874aa1e22fe8251495a8d0210e93aaaf"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_pretrained_80x60_0014.npz",
+      "sha256": "2bcba3f5fcc58090673eff98b259e5d0e41f5865e8407faba5f3511e0e5b0a4d"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_640x480_0001.npz",
+      "sha256": "ae99f6bbdb76373f41b641ed394fa9d8055fd705738016634c118c601214a42f"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_640x480_0009.npz",
+      "sha256": "4b886e065cc935d52a70dc251be8d49b0d887f61a87ed1ea0bfcc77cbdaeee90"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_640x480_0014.npz",
+      "sha256": "b2b0d61d8870779cf20301fcb8238a2f131a0009ab7ca7a283b22181adf2d281"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_480x360_0001.npz",
+      "sha256": "c326cc8c239cfb2b0919cb1e4927317a59848758ba7fffcce32f57894e8d7855"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_480x360_0009.npz",
+      "sha256": "b4e0f14bcda01ef927ecf0a2e3320fd247739bf530f6e101d24738b6d8ceb535"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_480x360_0014.npz",
+      "sha256": "aab555634d5b1d4d1d02ea6d695fd222632bf02cf0cc9418485e1957692157ab"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_320x240_0001.npz",
+      "sha256": "8a6eef6ad0433135fce5eb09143a859fde0fe3ba1d7604bf01ad68cfab99dbfc"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_320x240_0009.npz",
+      "sha256": "f61adadbb2b7ba92d35a88b971c91948751bfd1d0ae26163bd1dc6334bb7228f"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_320x240_0014.npz",
+      "sha256": "57d0b4633d873fcb1e35c3c25e15619e2ec283e3b0ff705a305a8cadc947c9ed"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_160x120_0001.npz",
+      "sha256": "0140459b322c509faf0079739f18d8ddfafc14a605d5dc0ed45e70c0f07ffee0"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_160x120_0009.npz",
+      "sha256": "b5ddad994a4df321bfbade2b82cb8392bb4bfc9445ca0ca3bb317bfec8b98cb5"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_160x120_0014.npz",
+      "sha256": "0e5e88134a096c8e45ed7b7b067b823754eb415a137d9de19912c2d943a3ea3e"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_80x60_0001.npz",
+      "sha256": "ea06bd1ea2de30209bef3495e7c8015b0c337ce2e2368cd3cd477d0fec7b017e"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_80x60_0009.npz",
+      "sha256": "8f9cc0dcc68e00aa5c946e494e0cab8e7c7eeeec71577b6635e99e3ee704c936"
+    },
+    {
+      "file": "results/predictions/test_examples/dav2_finetuned_80x60_0014.npz",
+      "sha256": "8ad1efb05c85aa96767ee2afff0caef913f2b73d41feb83706603f23b2dc6294"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_640x480_0001.npz",
+      "sha256": "e0e2d814ecf3ee22a0cf66520778552960d7ca4979fdc1c16c904d23d04f538a"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_640x480_0009.npz",
+      "sha256": "1328cb1adc64b79ce5d4fdc270b0164b73e0b19be845276c00ee187620bfdbfb"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_640x480_0014.npz",
+      "sha256": "0d4ad7a1b85335ed70ae20a8cc079e59753e6f65ea68b86ca2541f34219f0fa5"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_480x360_0001.npz",
+      "sha256": "937fdf9aa08f366b353a9b333e014bd5e4bc3068a6512f19a08cbae08ed91543"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_480x360_0009.npz",
+      "sha256": "38cafb8e78163911847da467225060c42fe029d590e62d2e1e0683a5c86e16c8"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_480x360_0014.npz",
+      "sha256": "8ef05d29199a94ff1b1cf3da284018ee29e1cbc45a9cc530deba3e6e069cc212"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_320x240_0001.npz",
+      "sha256": "f70ace2a427d41efcd241ecb9e77cfffcd794cf79e210b2e359c248b9ceaa0c5"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_320x240_0009.npz",
+      "sha256": "4543fdc4c4d9e9f667f8a226f0872aecea972a4e5d7165bee90f6473334c7719"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_320x240_0014.npz",
+      "sha256": "78f66a35d5fbae8038ee09876fe7fde26140eb0d3886dede9dc2d8e2c42f7847"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_160x120_0001.npz",
+      "sha256": "4d4466fe5dc92401e6ef9e8cc8141e2fde7a916ced78fdc271d2812e169b1977"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_160x120_0009.npz",
+      "sha256": "c37806be8e2729906144823e21e4dfba3878c6b9803ad7e87faab8a6f9019ff4"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_160x120_0014.npz",
+      "sha256": "85e6882068ee80d5d0a8a836ac3e9544c51993ad5167a1ad4c4edded27427e5e"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_80x60_0001.npz",
+      "sha256": "fcb78a86325db2199065415f9895df1c2f3c2e9b7168f377861303376dffb1f2"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_80x60_0009.npz",
+      "sha256": "20a93794232b66f6677d5a5a80aaccf4d131cfdfe903ecc672a7c2ba39948759"
+    },
+    {
+      "file": "results/predictions/test_examples/zoedepth_n_pretrained_80x60_0014.npz",
+      "sha256": "c28b311061ec4426c5a18aced51867964f9d96e70c5f67bdd1820834d6eec1d6"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "figures\\metrics_by_resolution.png",
+      "description": "Четыре средние метрики по пяти разрешениям",
+      "format": "png",
+      "sha256": "60cab863ac49a3dfb09c7f8156437c325b3b84210ebaa73f7e9982cb256c0d37"
+    },
+    {
+      "file": "figures\\metrics_by_resolution.pdf",
+      "description": "Четыре средние метрики по пяти разрешениям",
+      "format": "pdf",
+      "sha256": "38390532fd254ab30560f4119d6aa9da88e1f7ab569b2c55c4fe901225a58ab2"
+    },
+    {
+      "file": "figures\\finetuning_improvement.png",
+      "description": "Относительное снижение AbsRel после дообучения",
+      "format": "png",
+      "sha256": "41ad28d8516fde744e252c3617c27891742c2c7196b02215233e1c8d5f6eaf4e"
+    },
+    {
+      "file": "figures\\finetuning_improvement.pdf",
+      "description": "Относительное снижение AbsRel после дообучения",
+      "format": "pdf",
+      "sha256": "8963422620826344156a5d58e58832f9b4d7624324ea800a0bff38f5df994363"
+    },
+    {
+      "file": "figures\\paired_improvement.png",
+      "description": "Доля парных изображений с меньшим AbsRel после дообучения",
+      "format": "png",
+      "sha256": "1021c28c7646bd4004355008f88e1660628dff798ba6c5f4bb4cb7faa1e53d22"
+    },
+    {
+      "file": "figures\\paired_improvement.pdf",
+      "description": "Доля парных изображений с меньшим AbsRel после дообучения",
+      "format": "pdf",
+      "sha256": "74c5c5685f5583c9a5dd830aa9b059720a9aaefbc1057e789cc5e534c776f4d4"
+    },
+    {
+      "file": "figures\\qualitative_examples.png",
+      "description": "RGB, эталон и три модели, шкала глубины 0–10 м",
+      "format": "png",
+      "sha256": "9c40e381f391d363d7fe94a6fa080f2fa8ba61022d23c1a2dd574422f31248e6"
+    },
+    {
+      "file": "figures\\qualitative_examples.pdf",
+      "description": "RGB, эталон и три модели, шкала глубины 0–10 м",
+      "format": "pdf",
+      "sha256": "a0034a25b694259c03f82af20167056b4eb06259e1be29b063cedf9497215e21"
+    },
+    {
+      "file": "figures\\depth_error_examples.png",
+      "description": "Абсолютная ошибка, общая шкала 0–7 м",
+      "format": "png",
+      "sha256": "e4901b2c42afdf610555a41ac33edae6e0af40f5d92e82c743eaf493c9d47830"
+    },
+    {
+      "file": "figures\\depth_error_examples.pdf",
+      "description": "Абсолютная ошибка, общая шкала 0–7 м",
+      "format": "pdf",
+      "sha256": "392c277dfdd80746593e54af6ea9b4384ca054e50e46987719de5ec6e2f3e315"
+    },
+    {
+      "file": "figures\\architecture.png",
+      "description": "Упрощённая схема DAV2 и границы дообучения",
+      "format": "png",
+      "sha256": "1b5049967ccb773eae0f9ec0f3d8087588fd44e269bf598216e8eead4811605a"
+    },
+    {
+      "file": "figures\\architecture.pdf",
+      "description": "Упрощённая схема DAV2 и границы дообучения",
+      "format": "pdf",
+      "sha256": "894d56982dfa57f9334378928b086ec41ebf3ff92d2e3b94e76f9ca35c4d8151"
+    }
+  ]
+}

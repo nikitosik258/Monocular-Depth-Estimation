@@ -1,0 +1,73 @@
+# Датасет и метаданные загрузки; маленькие manifests можно явно включить позднее.
+/data/*
+!/data/.gitkeep
+
+# Веса моделей и checkpoints, включая внешние cache-каталоги.
+/checkpoints/*
+!/checkpoints/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+.cache/
+
+# Полные массивы предсказаний. Таблицы метрик и figures не исключены.
+/results/predictions/*
+!/results/predictions/.gitkeep
+/results/video/
+/figures.zip
+
+# Окружения и сборочные файлы Python.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.tmp/
+tests/pytest-temp/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Jupyter.
+.ipynb_checkpoints/
+
+# Временные файлы LaTeX; PDF и рисунки могут храниться в Git.
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.xdv
+
+# Локальные настройки, временные файлы и секреты.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+*.pem
+*.key

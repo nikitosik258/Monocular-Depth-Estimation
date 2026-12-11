@@ -1,0 +1,21 @@
+# Предварительный список остальных библиотек, не lock-файл.
+# torch и torchvision устанавливаются ОТДЕЛЬНО из официального CUDA-индекса:
+# Проверено: Python 3.12, torch==2.10.0, torchvision==0.25.0, индекс cu126.
+# Команды и границы проверки: results/logs/preprocessing.md.
+# Они намеренно не включены ниже: pip -r не должен сам выбирать CPU/CUDA-сборку.
+# Версии остальных пакетов подтвердить при интеграции моделей, затем зафиксировать.
+transformers==4.57.3
+huggingface-hub==0.36.2
+safetensors==0.8.0
+numpy
+pandas
+matplotlib
+opencv-python
+Pillow
+scipy
+h5py
+tqdm
+PyYAML
+jupyter
+ipykernel
+pytest

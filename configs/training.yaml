@@ -1,0 +1,63 @@
+# Конфигурация обучения этапа 7. Размеры: width, height.
+project: Monocular-Depth-Estimation
+status: stage_7
+seed: 42
+dataset:
+  name: NYU Depth V2
+  root: data
+  labeled_pairs: 1449
+  original_rgb_size_wh: [640, 480]
+  depth_unit: meters
+  official_train_count: 795
+  official_test_count: 654
+  train_manifest: data/manifests/train.csv
+  validation_manifest: data/manifests/val.csv
+  validation_split:
+    source: official_train_only
+    group_by: scene_id
+    target_train_count: 695
+    target_validation_count: 100
+    allow_count_deviation_for_whole_scenes: true
+    require_disjoint_scenes_across_train_validation_test: true
+model:
+  name: depth_anything_v2_small_metric_indoor
+  encoder: vits
+  backend: huggingface_transformers
+  revision: 8078d68a9c75a972131914f6afd0c1723be0da7f
+  pretrained_checkpoint: checkpoints/dav2
+  freeze_encoder: true
+  train_decoder: true
+preprocessing:
+  use_native_model_preprocessing: true
+  source_rgb_size_wh: [640, 480]
+  train_once_for_all_evaluation_resolutions: true
+loss:
+  name: masked_l1
+  exclude_invalid_ground_truth: true
+  empty_mask_policy: error
+optimizer:
+  name: AdamW
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-4
+scheduler:
+  name: CosineAnnealingLR
+  t_max: 15
+training:
+  max_epochs: 15
+  batch_size: 4  # Подтверждено на RTX 4070 Laptop, gradient accumulation = 1.
+  device: cuda
+  mixed_precision: fp16
+  num_workers: 0
+  early_stopping:
+    monitor: validation_absrel
+    mode: min
+    patience: 5
+  checkpoint:
+    monitor: validation_absrel
+    mode: min
+    best_path: checkpoints/dav2_finetuned_best.pth
+    last_path: checkpoints/dav2_finetuned_last.pth
+  use_test_for_training_or_selection: false
+outputs:
+  log_dir: results/logs
+  checkpoint_dir: checkpoints

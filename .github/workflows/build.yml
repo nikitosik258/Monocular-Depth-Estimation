@@ -1,0 +1,36 @@
+name: Build article PDF
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  latex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install XeLaTeX and Cyrillic fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-lang-cyrillic texlive-fonts-recommended fonts-texgyre
+          fc-cache -f
+
+      - name: Compile article twice
+        run: |
+          set -euo pipefail
+          xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -file-line-error article.tex
+          xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -file-line-error article.tex
+          test -s article.pdf
+
+      - name: Upload article PDF
+        uses: actions/upload-artifact@v4
+        with:
+          name: article-pdf
+          path: article.pdf
+          if-no-files-found: error
