@@ -81,8 +81,6 @@
 
 ## Научная статья
 
-Статья «Влияние разрешения изображения на качество монокулярной оценки глубины» оформлена в оригинальном [LaTeX-шаблоне НИТУ «МИСиС»](https://github.com/sadekovlar/misis-article-latex), объём — 7 страниц.
-
 [Исходник статьи](article.tex) · [GitHub Actions](https://github.com/nikitosik258/Monocular-Depth-Estimation/actions/workflows/build.yml)
 
 Workflow `Build article PDF` настроен на сборку XeLaTeX при push, pull request и ручном запуске. После успешного выполнения PDF доступен в артефакте `article-pdf`. Для сборки не нужны датасет, веса или Python.
