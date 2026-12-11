@@ -18,7 +18,7 @@ jobs:
       - name: Install XeLaTeX and Cyrillic fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-lang-cyrillic texlive-fonts-recommended fonts-texgyre
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-latex-extra texlive-lang-cyrillic texlive-fonts-recommended fonts-texgyre fonts-liberation poppler-utils
           fc-cache -f
 
       - name: Compile article twice
@@ -27,6 +27,8 @@ jobs:
           xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -file-line-error article.tex
           xelatex -no-shell-escape -interaction=nonstopmode -halt-on-error -file-line-error article.tex
           test -s article.pdf
+          pdftotext article.pdf article-check.txt
+          python3 -c "from pathlib import Path; text = Path('article-check.txt').read_text(encoding='utf-8'); assert 'монокулярной' in text and 'глубины' in text, 'Cyrillic text missing from PDF'"
 
       - name: Upload article PDF
         uses: actions/upload-artifact@v4

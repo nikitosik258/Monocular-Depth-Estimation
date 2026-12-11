@@ -1,5 +1,12 @@
 % !TEX program = xelatex
 \documentclass{misisarticle}
+% Cyrillic-capable fallback for Linux CI; keep the original Windows font.
+\IfFontExistsTF{Times New Roman}{}{%
+  \setmainfont{Liberation Serif}[Ligatures=TeX]
+  \renewfontfamily\cyrillicfont{Liberation Serif}[Script=Cyrillic,Ligatures=TeX]
+  \renewfontfamily\cyrillicfontsf{Liberation Sans}[Script=Cyrillic]
+  \renewfontfamily\cyrillicfonttt{Liberation Mono}[Script=Cyrillic]
+}
 \makeatletter
 \renewcommand{\misis@authorblock}[4]{%
   {\fontsize{9}{10}\selectfont
