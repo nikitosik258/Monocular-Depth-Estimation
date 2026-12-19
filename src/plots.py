@@ -12,6 +12,34 @@ import numpy as np
 from scripts.audit_data import depth_hw, rgb_hwc, valid_depth
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def custom_depth_figure(rgb, predictions, image_id, attribution):
+    """Qualitative comparison: one image, three models and five RGB sizes."""
+    from matplotlib.cm import ScalarMappable
+    from matplotlib.colors import Normalize
+
+    sizes = ((640, 480), (480, 360), (320, 240), (160, 120), (80, 60))
+    models = (('dav2_pretrained', 'DAV2 исходная'),
+              ('dav2_finetuned', 'DAV2 дообученная'),
+              ('zoedepth_n_pretrained', 'ZoeDepth-N'))
+    fig, axes = plt.subplots(3, 6, figsize=(14, 6.1), constrained_layout=True)
+    for row, (model, title) in enumerate(models):
+        axes[row, 0].imshow(rgb)
+        axes[row, 0].set_ylabel(title, fontsize=11)
+        for col, size in enumerate(sizes, 1):
+            depth = predictions[(model, *size)]
+            axes[row, col].imshow(depth, cmap='viridis', vmin=0, vmax=10)
+            if row == 0:
+                axes[row, col].set_title(f'{size[0]}×{size[1]}', fontsize=10)
+        for ax in axes[row]:
+            ax.set_xticks([])
+            ax.set_yticks([])
+    axes[0, 0].set_title('Исходное RGB', fontsize=10)
+    fig.colorbar(ScalarMappable(norm=Normalize(0, 10), cmap='viridis'), ax=axes,
+                 location='bottom', shrink=.52, pad=.025, label='Предсказанная глубина, м')
+    fig.suptitle(f'{image_id} · {attribution}', fontsize=10)
+    return fig
 RESOLUTIONS = [(640, 480), (480, 360), (320, 240), (160, 120), (80, 60)]
 
 

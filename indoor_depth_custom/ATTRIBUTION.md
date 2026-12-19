@@ -1,0 +1,24 @@
+# Атрибуция фотографий
+
+Фотографии принадлежат указанным авторам. Для каждого подготовленного PNG сохраняется указанная в строке лицензия. Изменения: учёт ориентации EXIF, центральное кадрирование до 4:3, уменьшение до 640×480 и сохранение RGB PNG. Никакого утверждения об одобрении исследования авторами фотографий не делается.
+
+- `images/living_01.png` — «Living Room.jpg», Tim Collins. [Источник](https://commons.wikimedia.org/wiki/File:Living_Room.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- `images/living_02.png` — «Living Room.JPG», Chakzon. [Источник](https://commons.wikimedia.org/wiki/File:Living_Room.JPG); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- `images/living_03.png` — «Living room of the largest presidential suite on one floor.jpg», Grand Hotel Djibloho. [Источник](https://commons.wikimedia.org/wiki/File:Living_room_of_the_largest_presidential_suite_on_one_floor.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- `images/living_04.png` — «Ostafyevo Estate Main House Main Living Room near The Gallery 2024-01-21 8987.jpg», Mike1979 Russia. [Источник](https://commons.wikimedia.org/wiki/File:Ostafyevo_Estate_Main_House_Main_Living_Room_near_The_Gallery_2024-01-21_8987.jpg); [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- `images/kitchen_01.png` — «Full kitchen view from wet bar.jpg», Zoe's Dog. [Источник](https://commons.wikimedia.org/wiki/File:Full_kitchen_view_from_wet_bar.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- `images/kitchen_02.png` — «Main kitchen.jpg», Mward1880. [Источник](https://commons.wikimedia.org/wiki/File:Main_kitchen.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- `images/kitchen_03.png` — «Modern kitchen with simple design and natural light during daytime.jpg», Shixart1985. [Источник](https://commons.wikimedia.org/wiki/File:Modern_kitchen_with_simple_design_and_natural_light_during_daytime.jpg); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+- `images/kitchen_04.png` — «2008 kitchen.JPG», Qeqertaq. [Источник](https://commons.wikimedia.org/wiki/File:2008_kitchen.JPG); [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
+- `images/corridor_01.png` — «Corridor in HPUPM.jpg», Wee Hong. [Источник](https://commons.wikimedia.org/wiki/File:Corridor_in_HPUPM.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- `images/corridor_02.png` — «Corridor in Presidio Division, March 2026.jpg», Pi.1415926535. [Источник](https://commons.wikimedia.org/wiki/File:Corridor_in_Presidio_Division,_March_2026.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- `images/corridor_03.png` — «Hallway between the office and the utilityroom», Anette Snarby. [Источник](https://www.flickr.com/photos/24454962@N00/2368698587/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- `images/corridor_04.png` — «Vatican Museum - Vaulted Corridor», Justus Hayes. [Источник](https://www.flickr.com/photos/shoes_on_wires/4143383933/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- `images/stairs_01.png` — «Stairway to Heathens», Nicolas Raymond (Bold Frontiers). [Источник](https://www.flickr.com/photos/82955120@N05/12277620214/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- `images/stairs_02.png` — «Intreior Paint Hallway and Steps», Olger Fallas Painting (olgerfallaspainting.com). [Источник](https://www.flickr.com/photos/49364825@N02/6843091825/); [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- `images/stairs_03.png` — «Spiral double helix staircase at the Vatican Museum, designed by Giuseppe Momo in 1932», Jiuguang Wang. [Источник](https://www.flickr.com/photos/jiuguangw/5134925627/); [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- `images/stairs_04.png` — «Stairs.», Martin Fisch (marfis75 on Flickr). [Источник](https://www.flickr.com/photos/marfis75/52783968440/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- `images/office_01.png` — «Fluidata_09», K2 Space. [Источник](https://www.flickr.com/photos/k2space/14228469594/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- `images/office_02.png` — «Moderner Büroarbeitsplatz mit leerem Monitor», Marco Verch (Wüstenigel). [Источник](https://www.flickr.com/photos/wuestenigel/55248808552/); [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- `images/office_03.png` — «BOARDROOM | TEDDINGTON», Complete Interior Design. [Источник](https://www.flickr.com/photos/completeinteriordesign/24204696032/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+- `images/office_04.png` — «Office Desk With Laptop», Marcus Wright / Bolton Business Finance, https://bolton-finance.co.uk. [Источник](https://www.flickr.com/photos/boltonbusinessfinance/51081312647/); [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).

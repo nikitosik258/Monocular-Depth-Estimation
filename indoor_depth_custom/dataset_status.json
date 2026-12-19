@@ -1,0 +1,35 @@
+{
+  "planned": 20,
+  "verified": 20,
+  "complete": true,
+  "counts": {
+    "corridor": 4,
+    "kitchen": 4,
+    "living_room": 4,
+    "office": 4,
+    "stairs": 4
+  },
+  "files": {
+    "images/living_01.png": "e028fe72a977ae5c6c600eb03df54f46b3b0be4396fa001c083b03efca45c707",
+    "images/living_02.png": "d439e1268c4bbb75e8cbbf31b8e7f834c0f72bb51c1775ae181f74c50e81aab4",
+    "images/living_03.png": "8b13026b6c880f09f9dc074f05e6448407f2f75a6a1819107d9ea9eef991466e",
+    "images/living_04.png": "63bf8621ea2780e609d088e480eff7f407429adde4dbfa69fa569e87365c9575",
+    "images/kitchen_01.png": "0b295c0ba224baaae4810e1948808a03199806f9b3f799635fba9576046c61c5",
+    "images/kitchen_02.png": "000706609a7d94ef298dfebad44eeea3627ac698fa8a10c5c2c0d60a28046629",
+    "images/kitchen_03.png": "9a6a256ff67e084d97297dd448064e0076fcee2f2ef0283459fd8e1c7001c7b7",
+    "images/kitchen_04.png": "29b6b5e35a7d8bf8dc1368001cec1e2b27692945746f3740d587db27c4460ec3",
+    "images/corridor_01.png": "f9c54137427d15ab8e8d4683881c14184a8870ad7f97b4658237c6562346e3db",
+    "images/corridor_02.png": "2875cfba5404feca376ac0dea6134f64fe8a2a325dfa2a62fc1c6e3fb7edcf55",
+    "images/corridor_03.png": "3e1b74b077138eaa3f401fa40d533506dd25189afad300e61a5bfe5846515c8e",
+    "images/corridor_04.png": "7c80b46dd147bb2ffcdb77d962bd810af035e0fa59bc61df3ff95858eed35554",
+    "images/stairs_01.png": "4113be494654b8dc04036d0714a8bce778358cb55dc6baac41036b21805885ee",
+    "images/stairs_02.png": "560d93016e2f22033e04de47d3bf3940cf9ead30f588c67db5c35f9c65b14bd4",
+    "images/stairs_03.png": "15ca53c99fca74d9d4bfc7f9c289f929c943d21cda91559b68fda7f071e24719",
+    "images/stairs_04.png": "6904932725d6e4dd2aaf51c283a82174290f5d6064e36dfd563ba416fc25c2b3",
+    "images/office_01.png": "eec61666521625b6c479f8ced284881681311092eecf230e3f23dbfee1a3806e",
+    "images/office_02.png": "91b46c409778d3aa2dd5ecc22918760126edbaf004e04d78e2afdaf638582f62",
+    "images/office_03.png": "7f6afe16767acbbb64811634aa0b67d2a342738752d96e6f8efc493b9c10d51f",
+    "images/office_04.png": "c27ac1e6d4ba9242c42b30c60b3cf924b7cbeb9d19ea0c01dafbeccbbfc34875"
+  },
+  "missing_or_unverified": []
+}
